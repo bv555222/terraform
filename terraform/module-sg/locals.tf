@@ -4,4 +4,6 @@ locals {
     Environment = var.env
     Terraform = true
   }
+
 }
+
