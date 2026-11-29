@@ -8,8 +8,8 @@ terraform {
   }
   
     backend "s3" {
-    bucket = "statefile-for-workspace"
-    key    = "remote-statefile/terraform.tfstate"
+    bucket = "my-roboshop-vpc-dev"
+    key    = "vpc_module"
     region = "us-east-1"
     #dynamodb_table = "terraform-state-lock"
     encrypt = true
@@ -19,5 +19,6 @@ terraform {
 }
 
 provider "aws" {
-  # Configuration options
+
+  region = "us-east-1"
 }
