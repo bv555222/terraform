@@ -18,3 +18,23 @@ variable "sg_description" {
   default = "for bastion host"
 }
 
+variable "alb_sg_name" {
+    type = string
+    default = "backend-alb"
+}
+
+variable "alb_sg_description" {
+  type = string
+  default = "for backend alb"
+}
+
+variable "vpn_sg_name" {
+    type = string
+    default = "vpn"
+}
+
+variable "vpn_sg_description" {
+  type = string
+  default = "for vpn"
+}
+
