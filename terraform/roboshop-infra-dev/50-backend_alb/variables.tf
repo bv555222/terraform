@@ -8,7 +8,3 @@ variable "env" {
     default = "dev"
 }
 
-variable "bastion_instance_type" {
-    type = string
-    default = "t3.micro"
-}

@@ -9,7 +9,7 @@ terraform {
   
     backend "s3" {
     bucket = "my-roboshop-dev"
-    key    = "vpc_module"
+    key    = "vpc_project"
     region = "us-east-1"
     #dynamodb_table = "terraform-state-lock"
     encrypt = true

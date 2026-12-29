@@ -16,7 +16,7 @@ module "backend_alb" {
   )
 }
 
-resource "aws_lb_listener" "backend_alb_listener" {
+resource "aws_lb_listener" "backend_alb_listenr_80" {
   load_balancer_arn = module.backend_alb.arn
   port              = 80
   protocol          = "HTTP"
@@ -25,9 +25,10 @@ resource "aws_lb_listener" "backend_alb_listener" {
     type             = "fixed-response"
     fixed_response {
       content_type = "text/html"
-      message_body = "<h1> This response is from Application load balancer </h1>"
+      message_body = "<h1> This response is from Application load balancer communication via Port 80 </h1>"
       status_code  = "200"
     }
   }
 }
+
 
